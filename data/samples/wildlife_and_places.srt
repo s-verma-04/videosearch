@@ -1,0 +1,63 @@
+1
+00:00:00,200 --> 00:00:02,800
+People fly kites at the seaside.
+
+2
+00:00:03,200 --> 00:00:05,800
+A dog waits beside a bicycle.
+
+3
+00:00:06,200 --> 00:00:08,800
+A group of horses grazing in a field.
+
+4
+00:00:09,200 --> 00:00:11,800
+An ancient temple in China.
+
+5
+00:00:12,200 --> 00:00:14,800
+A bald eagle with its white head.
+
+6
+00:00:15,200 --> 00:00:17,800
+A tabby cat looks at the camera.
+
+7
+00:00:18,200 --> 00:00:20,800
+A bus drives down a city street.
+
+8
+00:00:21,200 --> 00:00:23,800
+A giraffe and a zebra stand together.
+
+9
+00:00:24,200 --> 00:00:26,800
+A close look at a mandrill.
+
+10
+00:00:27,200 --> 00:00:29,800
+Time for a cup of coffee.
+
+11
+00:00:29,200 --> 00:00:31,800
+A flower in bloom.
+
+12
+00:00:32,200 --> 00:00:34,800
+A woman with her dog and her horse.
+
+13
+00:00:35,200 --> 00:00:37,800
+A butterfly rests on a leaf.
+
+14
+00:00:38,200 --> 00:00:40,800
+A rocket lifts off from the launch pad.
+
+15
+00:00:45,200 --> 00:00:47,800
+Thousands of galaxies in deep space.
+
+16
+00:00:48,200 --> 00:00:50,800
+Birds circle above an old palace.

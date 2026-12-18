@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}What's inside{% endblock %}
+{% block main %}
+<h1>What's inside your videos</h1>
+<p class="muted" style="max-width:70ch">Everything the detectors found across the library, most frequent first. Open a label to see every moment where it appears.</p>
+{% if not index %}<div class="empty"><p>Nothing yet. <a href="{{ url_for('library_page') }}">Add a video</a> to see what it contains.</p></div>{% endif %}
+{% for kind, items in index.items() %}
+<section class="tagsec">
+  <h2 class="k-{{ kind }}">{{ kind_labels[kind] }}</h2>
+  <div class="taggrid">
+  {% for name, nv, ns, best, species in items[:40] %}
+    {% set parts = best.split('/') %}
+    <a class="tagcard" href="{{ url_for('home', tag=name) }}">
+      {% if kind != 'color' %}<img src="{{ url_for('thumb', vid=parts[0], name=parts[1]) }}" alt="" loading="lazy">{% endif %}
+      <div><b>{{ name }}</b><br><span class="small muted">{{ ns }} moment{{ '' if ns == 1 else 's' }} in {{ nv }} video{{ '' if nv == 1 else 's' }}</span>
+      {% if species %}<br><span class="small muted">{{ species[:3]|join(', ') }}{% if species|length > 3 %}, …{% endif %}</span>{% endif %}</div>
+    </a>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+{% endblock %}

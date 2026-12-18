@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}{{ q or 'Search' }}{% endblock %}
+{% block main %}
+<form class="searchbar" method="get" action="{{ url_for('home') }}" role="search">
+  <input type="search" name="q" value="{{ q }}" placeholder="Describe a moment: a dog running on the beach" aria-label="Search your videos" {% if not results %}autofocus{% endif %}>
+  <button>Search</button>
+  <div class="options" style="flex-basis:100%">
+    <label>Model
+      <select name="mode">
+        <option value="smart" {% if mode=='smart' %}selected{% endif %}>AI search (CLIP + detectors)</option>
+        {% if lab_ready %}<option value="lab" {% if mode=='lab' %}selected{% endif %}>Lab model (CNN + GRU, shapes)</option>{% endif %}
+      </select></label>
+    <label>In
+      <select name="video"><option value="">All videos</option>
+        {% for v in videos %}<option value="{{ v.id }}" {% if video==v.id %}selected{% endif %}>{{ v.name }}</option>{% endfor %}
+      </select></label>
+    <label>Only moments with
+      <select name="kind"><option value="">anything</option>
+        {% for k in ['animal','person'] %}<option value="{{ k }}" {% if kind==k %}selected{% endif %}>{{ kind_labels[k]|lower }}</option>{% endfor %}
+      </select></label>
+    {% if tag %}<input type="hidden" name="tag" value="{{ tag }}"><span class="chip k-scene">label: {{ tag }} <a href="{{ url_for('home', q=q) }}" aria-label="Remove label filter">✕</a></span>{% endif %}
+  </div>
+</form>
+<form class="options" method="post" action="{{ url_for('search_image') }}" enctype="multipart/form-data">
+  <label>Or find moments that look like a picture: <input type="file" name="image" accept="image/*" required></label>
+  <button class="quiet">Search by image</button>
+</form>
+
+{% if message %}<p class="notice">{{ message }}</p>{% endif %}
+
+{% if not videos %}
+  <div class="empty">
+    <h2>Your library is empty</h2>
+    <p class="muted">Add a video and it is cut into scenes, every scene is checked for animals, people, objects and places, and then you can search it by describing what you want to see.</p>
+    <a class="btn" href="{{ url_for('library_page') }}">Add videos</a>
+  </div>
+{% elif results is none %}
+  <div class="examples"><span class="muted small">Try</span>
+    {% for e in examples %}<a href="{{ url_for('home', q=e) }}">{{ e }}</a>{% endfor %}
+    {% if lab_ready %}<a href="{{ url_for('home', q='red circle moving left', mode='lab') }}">red circle moving left (lab model)</a>{% endif %}
+  </div>
+{% else %}
+<div class="bay">
+  <section class="stage" aria-label="Player">
+    {% with src=None, hint='Choose a result to play that moment.' %}{% include "_player.html" %}{% endwith %}
+  </section>
+  <section aria-label="Results">
+    <div class="vhead" style="margin-bottom:8px">
+      <h2>{% if image_query %}Looks like {{ image_query }}{% elif tag and not q %}Labelled “{{ tag }}”{% else %}{{ results|length }} moment{{ '' if results|length == 1 else 's' }}{% endif %}</h2>
+      {% if concepts %}<span class="small muted">Looking for: {% for c in concepts %}<b>{% if c.count %}{{ c.count }} × {% endif %}{{ c.name }}</b>{{ ', ' if not loop.last }}{% endfor %}</span>{% endif %}
+    </div>
+    {% if not results %}
+      <p class="muted">No moment matches “{{ q }}” with enough confidence. Try fewer words, a broader term such as “animal”, or browse <a href="{{ url_for('tags_page') }}">what's inside</a> your videos.</p>
+    {% endif %}
+    <ol class="edl">
+    {% for r in results %}
+      <li><button type="button" class="hit" data-play="{{ url_for('media', name=library_file(r.video)) }}" data-start="{{ r.start }}" data-end="{{ r.end }}"
+          data-boxes='{{ r.boxes|tojson }}' data-label="{{ r.name }}">
+        <img src="{{ url_for('thumb', vid=r.thumb.split('/')[0], name=r.thumb.split('/')[1]) }}" alt="" loading="lazy">
+        <span>
+          <span class="row1"><span class="tc">{{ r.start|tc }} – {{ r.end|tc }}</span><span class="name">{{ r.name }}</span>
+            <span class="meter" title="match {{ '%d'|format(r.score*100) }}%"><i style="width:{{ '%d'|format(r.score*100) }}%"></i></span></span>
+          <span class="cap" style="display:block">{{ r.caption }}</span>
+          {% if r.reasons %}<span class="why">{% for w in r.reasons %}<span>{{ w }}</span>{% endfor %}</span>{% endif %}
+        </span>
+      </button>
+      <div class="small" style="padding:0 6px 10px 170px"><a href="{{ url_for('video_page', vid=r.video, t=r.start) }}">Open in video</a></div></li>
+    {% endfor %}
+    </ol>
+    {% if spoken %}
+      <h3 style="margin:22px 0 8px">Said in the subtitles</h3>
+      <ol class="edl">
+      {% for s in spoken %}
+        <li><button type="button" class="hit" style="grid-template-columns:1fr" data-play="{{ url_for('media', name=library_file(s.video)) }}" data-start="{{ s.start }}" data-end="{{ s.end }}" data-label="{{ s.name }}">
+          <span><span class="row1"><span class="tc">{{ s.start|tc }}</span><span class="name">{{ s.name }}</span></span>
+          <span class="cap" style="display:block">“{{ s.text }}”</span></span></button></li>
+      {% endfor %}
+      </ol>
+    {% endif %}
+  </section>
+</div>
+{% endif %}
+{% endblock %}

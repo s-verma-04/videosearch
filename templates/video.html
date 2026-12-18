@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% block title %}{{ v.name }}{% endblock %}
+{% block main %}
+{% set palette = ['#3b82c4','#d08c2b','#2f9e7a','#b4568c','#6c63c7','#c4543b','#5c8f2f','#2a9bb0'] %}
+<div class="vhead">
+  <div><h1>{{ v.name }}</h1>
+    <div class="facts"><span>{{ v.duration|tc }}</span><span>{{ v.shots|length }} shots in {{ v.scenes|length }} scenes</span>
+      <span>{{ v.segments|length }} moments</span><span>{{ v.width }}×{{ v.height }}, {{ v.fps|round(1) }} fps</span>
+      <span>analysed in {{ v.index_seconds }} s</span></div></div>
+  <div class="actions">
+    <a class="btn quiet" href="{{ url_for('home', video=v.id) }}">Search this video</a>
+    <a class="btn quiet" href="{{ url_for('report', vid=v.id, fmt='csv') }}">Download CSV</a>
+    <a class="btn quiet" href="{{ url_for('report', vid=v.id, fmt='json') }}">Download JSON</a>
+    <form method="post" action="{{ url_for('reindex_video', vid=v.id) }}"><button class="quiet">Analyse again</button></form>
+    <form method="post" action="{{ url_for('delete_video', vid=v.id) }}" onsubmit="return confirm('Remove {{ v.name }} and its analysis from the library? The original file on your computer is not touched.')"><button class="danger">Remove</button></form>
+  </div>
+</div>
+
+{% with src=url_for('media', name=v.file), hint='Click the strip or a moment below to jump there.' %}{% include "_player.html" %}{% endwith %}
+
+<div class="timeline" aria-label="Scene timeline">
+  <div class="strip" data-duration="{{ v.duration }}">
+    {% for s in v.segments %}
+      <button class="seg {% if loop.index0 and s.shot != v.segments[loop.index0-1].shot %}newshot{% endif %}" tabindex="-1"
+        style="flex:{{ (s.end - s.start)|round(3) }};background-image:url('{{ url_for('thumb', vid=v.id, name=s.thumb) }}');--scene-c:{{ palette[s.scene % 8] }}"
+        title="{{ s.start|tc }} {{ s.caption }}"></button>
+    {% endfor %}
+    <span class="head"></span>
+  </div>
+  <div class="scenebar">
+    {% for sc in v.scenes %}<span style="flex:{{ (sc.end - sc.start)|round(3) }};--scene-c:{{ palette[sc.scene % 8] }}" title="Scene {{ loop.index }}: {{ sc.label }}">{{ sc.label }}</span>{% endfor %}
+  </div>
+  <p class="small muted" style="margin:6px 0 0">Each tile is a moment; a white edge marks a camera cut, the coloured line underneath groups shots into scenes.</p>
+</div>
+
+<div class="grid2">
+  <section aria-label="Moments">
+    <h2 style="margin-bottom:8px">Moments</h2>
+    <ol class="edl">
+    {% for s in v.segments %}
+      <li><button type="button" class="hit" data-seg="{{ s.i }}" data-play="{{ url_for('media', name=v.file) }}" data-start="{{ s.start }}" data-end="{{ s.end }}"
+          data-boxes='{{ s.boxes|tojson }}' data-label="Shot {{ s.shot + 1 }}, scene {{ s.scene + 1 }}">
+        <img src="{{ url_for('thumb', vid=v.id, name=s.thumb) }}" alt="" loading="lazy">
+        <span><span class="row1"><span class="tc">{{ s.start|tc }} – {{ s.end|tc }}</span><span class="small muted">shot {{ s.shot + 1 }} · scene {{ s.scene + 1 }}</span></span>
+          <span class="cap" style="display:block">{{ s.caption }}</span></span>
+      </button>
+      <div style="padding:0 6px 10px 170px">{% with tags=s.tags, show_colors=True %}{% include "_tags.html" %}{% endwith %}</div></li>
+    {% endfor %}
+    </ol>
+  </section>
+
+  <section class="found" aria-label="What's in this video">
+    <h2>What's in this video</h2>
+    {% for kind in ['animal','person','scene','setting','object'] if v.summary.get(kind) %}
+      <h3 class="k-{{ kind }}">{{ kind_labels[kind] }}</h3>
+      <table>
+      {% for name, e in v.summary[kind]|by_frequency %}
+        <tr><td><a class="k-{{ kind }}" href="{{ url_for('home', tag=name, video=v.id) }}">{{ name }}</a>
+          {% if e.species %}<div class="small muted">{{ e.species|join(', ') }}</div>{% endif %}
+          {% if e.max_count > 1 %}<div class="small muted">up to {{ e.max_count }} at once</div>{% endif %}</td>
+          <td><div class="times">{% for a, b in e.times %}
+            <button type="button" data-play="{{ url_for('media', name=v.file) }}" data-start="{{ a }}" data-end="{{ b }}" data-label="{{ name }}"><span class="tc">{{ a|tc }}–{{ b|tc }}</span></button>
+          {% endfor %}</div></td></tr>
+      {% endfor %}
+      </table>
+    {% endfor %}
+    {% if v.subtitles %}
+      <h3>Subtitles</h3>
+      <table>{% for c in v.subtitles[:200] %}<tr><td style="width:70px"><button type="button" class="times" style="border:0;background:none;padding:0;cursor:pointer" data-play="{{ url_for('media', name=v.file) }}" data-start="{{ c.start }}" data-end="{{ c.end }}" data-label="subtitle"><span class="tc">{{ c.start|tc }}</span></button></td><td style="font-weight:400">{{ c.text }}</td></tr>{% endfor %}</table>
+    {% endif %}
+    <details class="more" {% if not v.has_subtitles %}open{% endif %}><summary>{{ 'Replace' if v.has_subtitles else 'Add' }} subtitles</summary>
+      <form method="post" action="{{ url_for('add_subtitles', vid=v.id) }}" enctype="multipart/form-data" class="options">
+        <input type="file" name="subtitles" accept=".srt,.vtt" required><button class="quiet">Upload subtitles</button>
+      </form>
+      <p class="small muted">Spoken words become searchable alongside what is seen.</p>
+    </details>
+  </section>
+</div>
+<script>window.START = {{ start|tojson }};</script>
+<script type="application/json" id="segdata">{{ seg_js|tojson }}</script>
+{% endblock %}

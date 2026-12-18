@@ -1,0 +1,1658 @@
+{
+ "id": "wildlife-and-places",
+ "name": "wildlife_and_places.mp4",
+ "file": "wildlife-and-places.mp4",
+ "digest": "7a5ab6394768d9a3",
+ "added": "2026-12-18T12:32:47",
+ "index_seconds": 19.4,
+ "has_subtitles": true,
+ "duration": 51.0,
+ "fps": 24.0,
+ "width": 960,
+ "height": 540,
+ "frames": 1224,
+ "shots": [
+  [
+   0.0,
+   3.0
+  ],
+  [
+   3.0,
+   6.0
+  ],
+  [
+   6.0,
+   9.0
+  ],
+  [
+   9.0,
+   12.0
+  ],
+  [
+   12.0,
+   15.0
+  ],
+  [
+   15.0,
+   18.0
+  ],
+  [
+   18.0,
+   21.0
+  ],
+  [
+   21.0,
+   24.0
+  ],
+  [
+   24.0,
+   27.0
+  ],
+  [
+   27.0,
+   29.562
+  ],
+  [
+   29.562,
+   32.0
+  ],
+  [
+   32.0,
+   35.0
+  ],
+  [
+   35.0,
+   38.0
+  ],
+  [
+   38.0,
+   45.0
+  ],
+  [
+   45.0,
+   48.0
+  ],
+  [
+   48.0,
+   51.0
+  ]
+ ],
+ "scenes": [
+  {
+   "scene": 0,
+   "start": 0.0,
+   "end": 3.0,
+   "label": "beach"
+  },
+  {
+   "scene": 1,
+   "start": 3.0,
+   "end": 6.0,
+   "label": "dog"
+  },
+  {
+   "scene": 2,
+   "start": 6.0,
+   "end": 9.0,
+   "label": "grassland, savanna"
+  },
+  {
+   "scene": 3,
+   "start": 9.0,
+   "end": 12.0,
+   "label": "temple or church"
+  },
+  {
+   "scene": 4,
+   "start": 12.0,
+   "end": 15.0,
+   "label": "lake or river, bird"
+  },
+  {
+   "scene": 5,
+   "start": 15.0,
+   "end": 18.0,
+   "label": "studio portrait, cat"
+  },
+  {
+   "scene": 6,
+   "start": 18.0,
+   "end": 21.0,
+   "label": "city street"
+  },
+  {
+   "scene": 7,
+   "start": 21.0,
+   "end": 24.0,
+   "label": "zoo, savanna"
+  },
+  {
+   "scene": 8,
+   "start": 24.0,
+   "end": 27.0,
+   "label": "savanna, monkey"
+  },
+  {
+   "scene": 9,
+   "start": 27.0,
+   "end": 29.562,
+   "label": "restaurant"
+  },
+  {
+   "scene": 10,
+   "start": 29.562,
+   "end": 32.0,
+   "label": "garden"
+  },
+  {
+   "scene": 11,
+   "start": 32.0,
+   "end": 35.0,
+   "label": "grassland, dog"
+  },
+  {
+   "scene": 12,
+   "start": 35.0,
+   "end": 38.0,
+   "label": "jungle, butterfly"
+  },
+  {
+   "scene": 13,
+   "start": 38.0,
+   "end": 45.0,
+   "label": "rocket launch"
+  },
+  {
+   "scene": 14,
+   "start": 45.0,
+   "end": 48.0,
+   "label": "outer space"
+  },
+  {
+   "scene": 15,
+   "start": 48.0,
+   "end": 51.0,
+   "label": "temple or church, bird"
+  }
+ ],
+ "segments": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.0,
+   "shot": 0,
+   "thumb": "0000.jpg",
+   "tags": [
+    {
+     "name": "beach",
+     "kind": "scene",
+     "conf": 0.702
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "kite",
+     "kind": "object",
+     "conf": 0.885,
+     "count": 4
+    },
+    {
+     "name": "person",
+     "kind": "person",
+     "conf": 0.819,
+     "count": 4
+    },
+    {
+     "name": "white",
+     "kind": "color",
+     "conf": 0.526
+    },
+    {
+     "name": "pink",
+     "kind": "color",
+     "conf": 0.263
+    }
+   ],
+   "boxes": [
+    {
+     "label": "kite",
+     "conf": 0.87,
+     "box": [
+      0.4433,
+      0.0411,
+      0.4978,
+      0.1325
+     ]
+    },
+    {
+     "label": "person",
+     "conf": 0.82,
+     "box": [
+      0.1866,
+      0.7991,
+      0.2232,
+      0.9901
+     ]
+    },
+    {
+     "label": "person",
+     "conf": 0.8,
+     "box": [
+      0.1146,
+      0.6949,
+      0.1506,
+      0.877
+     ]
+    },
+    {
+     "label": "kite",
+     "conf": 0.78,
+     "box": [
+      0.2284,
+      0.2344,
+      0.2466,
+      0.2914
+     ]
+    },
+    {
+     "label": "kite",
+     "conf": 0.64,
+     "box": [
+      0.4325,
+      0.3672,
+      0.4507,
+      0.395
+     ]
+    },
+    {
+     "label": "person",
+     "conf": 0.61,
+     "box": [
+      0.0941,
+      0.5657,
+      0.1108,
+      0.6386
+     ]
+    },
+    {
+     "label": "person",
+     "conf": 0.52,
+     "box": [
+      0.1599,
+      0.6039,
+      0.1702,
+      0.6438
+     ]
+    }
+   ],
+   "caption": "Outdoors, beach: 4 people, 4 kites",
+   "scene": 0
+  },
+  {
+   "i": 1,
+   "start": 3.0,
+   "end": 6.0,
+   "shot": 1,
+   "thumb": "0001.jpg",
+   "tags": [
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.998
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.992
+    },
+    {
+     "name": "dog",
+     "kind": "animal",
+     "conf": 0.9,
+     "count": 1
+    },
+    {
+     "name": "bicycle",
+     "kind": "object",
+     "conf": 0.93,
+     "count": 1
+    },
+    {
+     "name": "truck",
+     "kind": "object",
+     "conf": 0.721,
+     "count": 1
+    },
+    {
+     "name": "gray",
+     "kind": "color",
+     "conf": 0.399
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.311
+    }
+   ],
+   "boxes": [
+    {
+     "label": "bicycle",
+     "conf": 0.91,
+     "box": [
+      0.2455,
+      0.2542,
+      0.6881,
+      0.7729
+     ]
+    },
+    {
+     "label": "dog",
+     "conf": 0.88,
+     "box": [
+      0.2399,
+      0.388,
+      0.4272,
+      0.9865
+     ]
+    },
+    {
+     "label": "truck",
+     "conf": 0.72,
+     "box": [
+      0.5899,
+      0.1248,
+      0.8231,
+      0.3066
+     ]
+    }
+   ],
+   "caption": "Outdoors: a dog, a bicycle, a truck",
+   "scene": 1
+  },
+  {
+   "i": 2,
+   "start": 6.0,
+   "end": 9.0,
+   "shot": 2,
+   "thumb": "0002.jpg",
+   "tags": [
+    {
+     "name": "grassland",
+     "kind": "scene",
+     "conf": 0.445
+    },
+    {
+     "name": "savanna",
+     "kind": "scene",
+     "conf": 0.365
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.998
+    },
+    {
+     "name": "horse",
+     "kind": "animal",
+     "conf": 0.925,
+     "count": 4
+    },
+    {
+     "name": "gray",
+     "kind": "color",
+     "conf": 0.65
+    }
+   ],
+   "boxes": [
+    {
+     "label": "horse",
+     "conf": 0.92,
+     "box": [
+      0.0433,
+      0.3624,
+      0.4104,
+      0.8146
+     ]
+    },
+    {
+     "label": "horse",
+     "conf": 0.8,
+     "box": [
+      0.5467,
+      0.3971,
+      0.7375,
+      0.6824
+     ]
+    },
+    {
+     "label": "horse",
+     "conf": 0.76,
+     "box": [
+      0.3137,
+      0.3643,
+      0.5335,
+      0.713
+     ]
+    },
+    {
+     "label": "horse",
+     "conf": 0.66,
+     "box": [
+      0.0442,
+      0.3451,
+      0.2221,
+      0.5374
+     ]
+    }
+   ],
+   "caption": "Outdoors, grassland: 4 horses",
+   "scene": 2
+  },
+  {
+   "i": 3,
+   "start": 9.0,
+   "end": 12.0,
+   "shot": 3,
+   "thumb": "0003.jpg",
+   "tags": [
+    {
+     "name": "temple or church",
+     "kind": "scene",
+     "conf": 0.969
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "white",
+     "kind": "color",
+     "conf": 0.37
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.29
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, temple or church",
+   "scene": 3
+  },
+  {
+   "i": 4,
+   "start": 12.0,
+   "end": 15.0,
+   "shot": 4,
+   "thumb": "0004.jpg",
+   "tags": [
+    {
+     "name": "lake or river",
+     "kind": "scene",
+     "conf": 0.855
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.987
+    },
+    {
+     "name": "bird",
+     "kind": "animal",
+     "conf": 0.945,
+     "count": 1,
+     "species": "bald eagle",
+     "group": "bird"
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.724
+    }
+   ],
+   "boxes": [
+    {
+     "label": "bird",
+     "conf": 0.95,
+     "box": [
+      0.1975,
+      0.1345,
+      0.7624,
+      0.9159
+     ]
+    }
+   ],
+   "caption": "Outdoors, lake or river: a bald eagle",
+   "scene": 4
+  },
+  {
+   "i": 5,
+   "start": 15.0,
+   "end": 18.0,
+   "shot": 5,
+   "thumb": "0005.jpg",
+   "tags": [
+    {
+     "name": "studio portrait",
+     "kind": "scene",
+     "conf": 0.366
+    },
+    {
+     "name": "cat",
+     "kind": "animal",
+     "conf": 0.877,
+     "count": 1,
+     "species": "Egyptian cat",
+     "group": "cat"
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.504
+    },
+    {
+     "name": "gray",
+     "kind": "color",
+     "conf": 0.416
+    }
+   ],
+   "boxes": [
+    {
+     "label": "cat",
+     "conf": 0.88,
+     "box": [
+      0.074,
+      0.0061,
+      0.8322,
+      0.9866
+     ]
+    }
+   ],
+   "caption": "Studio portrait: an Egyptian cat",
+   "scene": 5
+  },
+  {
+   "i": 6,
+   "start": 18.0,
+   "end": 21.0,
+   "shot": 6,
+   "thumb": "0006.jpg",
+   "tags": [
+    {
+     "name": "city street",
+     "kind": "scene",
+     "conf": 0.646
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "person",
+     "kind": "person",
+     "conf": 0.821,
+     "count": 3
+    },
+    {
+     "name": "bus",
+     "kind": "object",
+     "conf": 0.879,
+     "count": 1
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.397
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.283
+    }
+   ],
+   "boxes": [
+    {
+     "label": "bus",
+     "conf": 0.87,
+     "box": [
+      0.2728,
+      0.1834,
+      0.7299,
+      0.7144
+     ]
+    },
+    {
+     "label": "person",
+     "conf": 0.82,
+     "box": [
+      0.394,
+      0.356,
+      0.4665,
+      0.8224
+     ]
+    },
+    {
+     "label": "person",
+     "conf": 0.81,
+     "box": [
+      0.2973,
+      0.3479,
+      0.4078,
+      0.8724
+     ]
+    },
+    {
+     "label": "person",
+     "conf": 0.79,
+     "box": [
+      0.6509,
+      0.3475,
+      0.7308,
+      0.8377
+     ]
+    }
+   ],
+   "caption": "Outdoors, city street: 3 people, a bus",
+   "scene": 6
+  },
+  {
+   "i": 7,
+   "start": 21.0,
+   "end": 24.0,
+   "shot": 7,
+   "thumb": "0007.jpg",
+   "tags": [
+    {
+     "name": "zoo",
+     "kind": "scene",
+     "conf": 0.604
+    },
+    {
+     "name": "savanna",
+     "kind": "scene",
+     "conf": 0.396
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.994
+    },
+    {
+     "name": "giraffe",
+     "kind": "animal",
+     "conf": 0.952,
+     "count": 1
+    },
+    {
+     "name": "zebra",
+     "kind": "animal",
+     "conf": 0.85,
+     "count": 1,
+     "species": "zebra",
+     "group": "zebra"
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.444
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.268
+    }
+   ],
+   "boxes": [
+    {
+     "label": "giraffe",
+     "conf": 0.94,
+     "box": [
+      0.4,
+      0.0409,
+      0.7522,
+      0.9623
+     ]
+    },
+    {
+     "label": "zebra",
+     "conf": 0.85,
+     "box": [
+      0.506,
+      0.4302,
+      0.7209,
+      0.9509
+     ]
+    }
+   ],
+   "caption": "Outdoors, zoo: a giraffe, a zebra",
+   "scene": 7
+  },
+  {
+   "i": 8,
+   "start": 24.0,
+   "end": 27.0,
+   "shot": 8,
+   "thumb": "0008.jpg",
+   "tags": [
+    {
+     "name": "savanna",
+     "kind": "scene",
+     "conf": 0.38
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.974
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.931
+    },
+    {
+     "name": "scissors",
+     "kind": "object",
+     "conf": 0.553,
+     "count": 1
+    },
+    {
+     "name": "monkey",
+     "kind": "animal",
+     "conf": 0.913,
+     "count": null,
+     "species": "baboon",
+     "group": "monkey"
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.424
+    },
+    {
+     "name": "gray",
+     "kind": "color",
+     "conf": 0.3
+    }
+   ],
+   "boxes": [
+    {
+     "label": "scissors",
+     "conf": 0.55,
+     "box": [
+      0.3683,
+      0.1411,
+      0.5907,
+      0.9269
+     ]
+    }
+   ],
+   "caption": "Outdoors, savanna: a baboon, a scissors",
+   "scene": 8
+  },
+  {
+   "i": 9,
+   "start": 27.0,
+   "end": 29.562,
+   "shot": 9,
+   "thumb": "0009.jpg",
+   "tags": [
+    {
+     "name": "restaurant",
+     "kind": "scene",
+     "conf": 0.986
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.951
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.979
+    },
+    {
+     "name": "cup",
+     "kind": "object",
+     "conf": 0.877,
+     "count": 1
+    },
+    {
+     "name": "dining table",
+     "kind": "object",
+     "conf": 0.807,
+     "count": 1
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.288
+    }
+   ],
+   "boxes": [
+    {
+     "label": "cup",
+     "conf": 0.88,
+     "box": [
+      0.3181,
+      0.0315,
+      0.6704,
+      0.7795
+     ]
+    },
+    {
+     "label": "dining table",
+     "conf": 0.81,
+     "box": [
+      0.0553,
+      0.0042,
+      0.9296,
+      0.9905
+     ]
+    }
+   ],
+   "caption": "Outdoors, restaurant: a cup, a dining table",
+   "scene": 9
+  },
+  {
+   "i": 10,
+   "start": 29.562,
+   "end": 32.0,
+   "shot": 10,
+   "thumb": "0010.jpg",
+   "tags": [
+    {
+     "name": "garden",
+     "kind": "scene",
+     "conf": 0.994
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.996
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.993
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.585
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, garden",
+   "scene": 10
+  },
+  {
+   "i": 11,
+   "start": 32.0,
+   "end": 35.0,
+   "shot": 11,
+   "thumb": "0011.jpg",
+   "tags": [
+    {
+     "name": "grassland",
+     "kind": "scene",
+     "conf": 0.548
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "dog",
+     "kind": "animal",
+     "conf": 0.891,
+     "count": 1,
+     "species": "German shepherd",
+     "group": "dog"
+    },
+    {
+     "name": "horse",
+     "kind": "animal",
+     "conf": 0.926,
+     "count": 1
+    },
+    {
+     "name": "person",
+     "kind": "person",
+     "conf": 0.91,
+     "count": 1
+    },
+    {
+     "name": "gray",
+     "kind": "color",
+     "conf": 0.533
+    }
+   ],
+   "boxes": [
+    {
+     "label": "horse",
+     "conf": 0.93,
+     "box": [
+      0.6067,
+      0.3079,
+      0.8959,
+      0.8489
+     ]
+    },
+    {
+     "label": "person",
+     "conf": 0.9,
+     "box": [
+      0.294,
+      0.2058,
+      0.4177,
+      0.9249
+     ]
+    },
+    {
+     "label": "dog",
+     "conf": 0.89,
+     "box": [
+      0.1089,
+      0.6336,
+      0.3141,
+      0.8475
+     ]
+    }
+   ],
+   "caption": "Outdoors, grassland: a German shepherd, a horse, a person",
+   "scene": 11
+  },
+  {
+   "i": 12,
+   "start": 35.0,
+   "end": 38.0,
+   "shot": 12,
+   "thumb": "0012.jpg",
+   "tags": [
+    {
+     "name": "jungle",
+     "kind": "scene",
+     "conf": 0.647
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.998
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.973
+    },
+    {
+     "name": "butterfly",
+     "kind": "animal",
+     "conf": 0.488,
+     "count": null,
+     "species": "ringlet",
+     "group": "butterfly"
+    },
+    {
+     "name": "brown",
+     "kind": "color",
+     "conf": 0.272
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, jungle: a ringlet",
+   "scene": 12
+  },
+  {
+   "i": 13,
+   "start": 38.0,
+   "end": 43.0,
+   "shot": 13,
+   "thumb": "0013.jpg",
+   "tags": [
+    {
+     "name": "rocket launch",
+     "kind": "scene",
+     "conf": 1.0
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.992
+    },
+    {
+     "name": "night",
+     "kind": "setting",
+     "conf": 0.888
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.64
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, rocket launch",
+   "scene": 13
+  },
+  {
+   "i": 14,
+   "start": 43.0,
+   "end": 45.0,
+   "shot": 13,
+   "thumb": "0014.jpg",
+   "tags": [
+    {
+     "name": "rocket launch",
+     "kind": "scene",
+     "conf": 0.999
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.991
+    },
+    {
+     "name": "night",
+     "kind": "setting",
+     "conf": 0.848
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.614
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, rocket launch",
+   "scene": 13
+  },
+  {
+   "i": 15,
+   "start": 45.0,
+   "end": 48.0,
+   "shot": 14,
+   "thumb": "0015.jpg",
+   "tags": [
+    {
+     "name": "outer space",
+     "kind": "scene",
+     "conf": 0.991
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.871
+    },
+    {
+     "name": "night",
+     "kind": "setting",
+     "conf": 0.856
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.983
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, outer space",
+   "scene": 14
+  },
+  {
+   "i": 16,
+   "start": 48.0,
+   "end": 51.0,
+   "shot": 15,
+   "thumb": "0016.jpg",
+   "tags": [
+    {
+     "name": "temple or church",
+     "kind": "scene",
+     "conf": 0.975
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 1.0
+    },
+    {
+     "name": "bird",
+     "kind": "animal",
+     "conf": 0.523,
+     "count": 2
+    },
+    {
+     "name": "blue",
+     "kind": "color",
+     "conf": 0.354
+    },
+    {
+     "name": "gray",
+     "kind": "color",
+     "conf": 0.296
+    }
+   ],
+   "boxes": [
+    {
+     "label": "bird",
+     "conf": 0.52,
+     "box": [
+      0.301,
+      0.152,
+      0.3295,
+      0.1861
+     ]
+    },
+    {
+     "label": "bird",
+     "conf": 0.49,
+     "box": [
+      0.3972,
+      0.1115,
+      0.4204,
+      0.1462
+     ]
+    }
+   ],
+   "caption": "Outdoors, temple or church: 2 birds",
+   "scene": 15
+  }
+ ],
+ "summary": {
+  "scene": {
+   "beach": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      0.0,
+      3.0
+     ]
+    ],
+    "conf": 0.702
+   },
+   "grassland": {
+    "segments": 2,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      6.0,
+      9.0
+     ],
+     [
+      32.0,
+      35.0
+     ]
+    ],
+    "conf": 0.548
+   },
+   "savanna": {
+    "segments": 3,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      6.0,
+      9.0
+     ],
+     [
+      21.0,
+      27.0
+     ]
+    ],
+    "conf": 0.396
+   },
+   "temple or church": {
+    "segments": 2,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      9.0,
+      12.0
+     ],
+     [
+      48.0,
+      51.0
+     ]
+    ],
+    "conf": 0.975
+   },
+   "lake or river": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      12.0,
+      15.0
+     ]
+    ],
+    "conf": 0.855
+   },
+   "studio portrait": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      15.0,
+      18.0
+     ]
+    ],
+    "conf": 0.366
+   },
+   "city street": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      18.0,
+      21.0
+     ]
+    ],
+    "conf": 0.646
+   },
+   "zoo": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      21.0,
+      24.0
+     ]
+    ],
+    "conf": 0.604
+   },
+   "restaurant": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      27.0,
+      29.562
+     ]
+    ],
+    "conf": 0.986
+   },
+   "garden": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      29.562,
+      32.0
+     ]
+    ],
+    "conf": 0.994
+   },
+   "jungle": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      35.0,
+      38.0
+     ]
+    ],
+    "conf": 0.647
+   },
+   "rocket launch": {
+    "segments": 2,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      38.0,
+      45.0
+     ]
+    ],
+    "conf": 1.0
+   },
+   "outer space": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      45.0,
+      48.0
+     ]
+    ],
+    "conf": 0.991
+   }
+  },
+  "setting": {
+   "outdoors": {
+    "segments": 16,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      0.0,
+      15.0
+     ],
+     [
+      18.0,
+      51.0
+     ]
+    ],
+    "conf": 1.0
+   },
+   "daytime": {
+    "segments": 13,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      0.0,
+      15.0
+     ],
+     [
+      18.0,
+      38.0
+     ],
+     [
+      48.0,
+      51.0
+     ]
+    ],
+    "conf": 1.0
+   },
+   "night": {
+    "segments": 3,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      38.0,
+      48.0
+     ]
+    ],
+    "conf": 0.888
+   }
+  },
+  "object": {
+   "kite": {
+    "segments": 1,
+    "max_count": 4,
+    "species": [],
+    "times": [
+     [
+      0.0,
+      3.0
+     ]
+    ],
+    "conf": 0.885
+   },
+   "bicycle": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      3.0,
+      6.0
+     ]
+    ],
+    "conf": 0.93
+   },
+   "truck": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      3.0,
+      6.0
+     ]
+    ],
+    "conf": 0.721
+   },
+   "bus": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      18.0,
+      21.0
+     ]
+    ],
+    "conf": 0.879
+   },
+   "scissors": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      24.0,
+      27.0
+     ]
+    ],
+    "conf": 0.553
+   },
+   "cup": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      27.0,
+      29.562
+     ]
+    ],
+    "conf": 0.877
+   },
+   "dining table": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      27.0,
+      29.562
+     ]
+    ],
+    "conf": 0.807
+   }
+  },
+  "person": {
+   "person": {
+    "segments": 3,
+    "max_count": 4,
+    "species": [],
+    "times": [
+     [
+      0.0,
+      3.0
+     ],
+     [
+      18.0,
+      21.0
+     ],
+     [
+      32.0,
+      35.0
+     ]
+    ],
+    "conf": 0.91
+   }
+  },
+  "animal": {
+   "dog": {
+    "segments": 2,
+    "max_count": 1,
+    "species": [
+     "German shepherd"
+    ],
+    "times": [
+     [
+      3.0,
+      6.0
+     ],
+     [
+      32.0,
+      35.0
+     ]
+    ],
+    "conf": 0.9
+   },
+   "horse": {
+    "segments": 2,
+    "max_count": 4,
+    "species": [],
+    "times": [
+     [
+      6.0,
+      9.0
+     ],
+     [
+      32.0,
+      35.0
+     ]
+    ],
+    "conf": 0.926
+   },
+   "bird": {
+    "segments": 2,
+    "max_count": 2,
+    "species": [
+     "bald eagle"
+    ],
+    "times": [
+     [
+      12.0,
+      15.0
+     ],
+     [
+      48.0,
+      51.0
+     ]
+    ],
+    "conf": 0.945
+   },
+   "cat": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [
+     "Egyptian cat"
+    ],
+    "times": [
+     [
+      15.0,
+      18.0
+     ]
+    ],
+    "conf": 0.877
+   },
+   "giraffe": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      21.0,
+      24.0
+     ]
+    ],
+    "conf": 0.952
+   },
+   "zebra": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      21.0,
+      24.0
+     ]
+    ],
+    "conf": 0.85
+   },
+   "monkey": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [
+     "baboon"
+    ],
+    "times": [
+     [
+      24.0,
+      27.0
+     ]
+    ],
+    "conf": 0.913
+   },
+   "butterfly": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [
+     "ringlet"
+    ],
+    "times": [
+     [
+      35.0,
+      38.0
+     ]
+    ],
+    "conf": 0.488
+   }
+  }
+ }
+}

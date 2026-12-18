@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Library{% endblock %}
+{% block main %}
+<div class="vhead"><div><h1>Library</h1>
+  <div class="facts"><span>{{ videos|length }} video{{ '' if videos|length == 1 else 's' }}</span>
+  <span>{{ (videos|sum(attribute='duration') / 60)|round(1) }} minutes of footage</span>
+  <span>{{ videos|map(attribute='segments')|map('length')|sum }} searchable moments</span></div></div>
+</div>
+
+<form id="upload" method="post" action="{{ url_for('upload') }}" enctype="multipart/form-data">
+  <div class="dropzone">
+    <h2>Add videos</h2>
+    <p class="muted small" style="margin:0">Drop files here or choose them. MP4, WebM, MOV, MKV, AVI or M4V. Each video is cut into scenes and analysed in the background; about half a minute per minute of HD video on a laptop CPU.</p>
+    <div class="fields">
+      <label>Videos <input type="file" name="video" accept="video/*,.mkv,.avi,.mov" multiple required></label>
+      <label>Subtitles, optional <input type="file" name="subtitles" accept=".srt,.vtt"></label>
+      <label class="small"><input type="checkbox" name="lab" value="1"> Also index with the lab model (synthetic shape videos only)</label>
+      <button>Add to library</button>
+    </div>
+    <p id="formmsg" class="notice error" {% if not message %}hidden{% endif %}>{{ message }}</p>
+  </div>
+</form>
+<ul id="jobs" class="jobs" aria-live="polite"></ul>
+
+{% if videos %}
+<ul class="vlist">
+{% for v in videos|sort(attribute='added', reverse=true) %}
+  {% set mid = v.segments[(v.segments|length) // 2] %}
+  <li>
+    <a href="{{ url_for('video_page', vid=v.id) }}"><img src="{{ url_for('thumb', vid=v.id, name=mid.thumb) }}" alt="" loading="lazy"></a>
+    <div>
+      <h3><a href="{{ url_for('video_page', vid=v.id) }}">{{ v.name }}</a></h3>
+      <div class="facts"><span>{{ v.duration|tc }}</span><span>{{ v.shots|length }} shots</span><span>{{ v.scenes|length }} scenes</span>
+        <span>{{ v.width }}×{{ v.height }}</span>{% if v.has_subtitles %}<span>subtitles</span>{% endif %}<span>added {{ v.added[:10] }}</span></div>
+      <div class="chips">
+      {% for kind in ['animal','person','scene'] %}{% for name, e in (v.summary.get(kind, {})|by_frequency)[:6] %}
+        <a class="chip k-{{ kind }}" href="{{ url_for('home', tag=name, video=v.id) }}">{{ e.species[0] if e.species|length == 1 else name }}</a>
+      {% endfor %}{% endfor %}
+      </div>
+    </div>
+    <a class="btn quiet" href="{{ url_for('video_page', vid=v.id) }}">Open</a>
+  </li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

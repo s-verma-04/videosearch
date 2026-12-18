@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,000
+Now you can see a white triangle travelling right.
+
+2
+00:00:02,000 --> 00:00:04,000
+Now you can see a white circle travelling down.
+
+3
+00:00:04,000 --> 00:00:06,000
+Now you can see a red circle travelling left.
+
+4
+00:00:06,000 --> 00:00:08,000
+Now you can see a red circle travelling up.
+
+5
+00:00:08,000 --> 00:00:10,000
+Now you can see a purple square travelling down.
+
+6
+00:00:10,000 --> 00:00:12,000
+Now you can see a blue triangle travelling left.
+
+7
+00:00:12,000 --> 00:00:14,000
+Now you can see a yellow circle travelling down.
+
+8
+00:00:14,000 --> 00:00:16,000
+Now you can see a white triangle travelling up.

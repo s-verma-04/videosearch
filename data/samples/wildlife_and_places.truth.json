@@ -1,0 +1,174 @@
+[
+ {
+  "image": "kites_beach",
+  "start": 0.0,
+  "end": 3.0,
+  "transition_after": "cut",
+  "query": "kites flying on the beach",
+  "animals": [],
+  "scene": "beach",
+  "objects": [
+   "person",
+   "kite"
+  ]
+ },
+ {
+  "image": "dog_bicycle",
+  "start": 3.0,
+  "end": 6.0,
+  "transition_after": "cut",
+  "query": "a dog sitting next to a bicycle",
+  "animals": [
+   "dog"
+  ],
+  "objects": [
+   "bicycle"
+  ]
+ },
+ {
+  "image": "horses",
+  "start": 6.0,
+  "end": 9.0,
+  "transition_after": "cut",
+  "query": "a herd of horses",
+  "animals": [
+   "horse"
+  ]
+ },
+ {
+  "image": "temple",
+  "start": 9.0,
+  "end": 12.0,
+  "transition_after": "cut",
+  "query": "an old temple",
+  "animals": [],
+  "scene": "temple or church"
+ },
+ {
+  "image": "eagle",
+  "start": 12.0,
+  "end": 15.0,
+  "transition_after": "cut",
+  "query": "an eagle",
+  "animals": [
+   "bird"
+  ]
+ },
+ {
+  "image": "cat",
+  "start": 15.0,
+  "end": 18.0,
+  "transition_after": "cut",
+  "query": "a cat",
+  "animals": [
+   "cat"
+  ]
+ },
+ {
+  "image": "bus_street",
+  "start": 18.0,
+  "end": 21.0,
+  "transition_after": "cut",
+  "query": "a bus on a city street",
+  "animals": [],
+  "scene": "city street",
+  "objects": [
+   "bus",
+   "person"
+  ]
+ },
+ {
+  "image": "giraffe_zebra",
+  "start": 21.0,
+  "end": 24.0,
+  "transition_after": "cut",
+  "query": "a giraffe and a zebra",
+  "animals": [
+   "giraffe",
+   "zebra"
+  ]
+ },
+ {
+  "image": "baboon",
+  "start": 24.0,
+  "end": 27.0,
+  "transition_after": "cut",
+  "query": "a monkey's face",
+  "animals": [
+   "monkey"
+  ]
+ },
+ {
+  "image": "coffee",
+  "start": 27.0,
+  "end": 29.5,
+  "transition_after": "dissolve",
+  "query": "a cup of coffee",
+  "animals": [],
+  "objects": [
+   "cup"
+  ]
+ },
+ {
+  "image": "flower",
+  "start": 29.5,
+  "end": 32.0,
+  "transition_after": "cut",
+  "query": "a pink flower",
+  "animals": [],
+  "scene": "garden"
+ },
+ {
+  "image": "person_dog_horse",
+  "start": 32.0,
+  "end": 35.0,
+  "transition_after": "cut",
+  "query": "a woman with her dog and horse",
+  "animals": [
+   "dog",
+   "horse"
+  ],
+  "objects": [
+   "person"
+  ]
+ },
+ {
+  "image": "butterfly",
+  "start": 35.0,
+  "end": 38.0,
+  "transition_after": "cut",
+  "query": "a butterfly",
+  "animals": [
+   "butterfly"
+  ]
+ },
+ {
+  "image": "rocket",
+  "start": 38.0,
+  "end": 45.0,
+  "transition_after": "cut",
+  "query": "a rocket launch",
+  "animals": [],
+  "scene": "rocket launch"
+ },
+ {
+  "image": "deep_space",
+  "start": 45.0,
+  "end": 48.0,
+  "transition_after": "cut",
+  "query": "galaxies in deep space",
+  "animals": [],
+  "scene": "outer space"
+ },
+ {
+  "image": "birds_building",
+  "start": 48.0,
+  "end": 51.0,
+  "transition_after": null,
+  "query": "birds flying over a palace",
+  "animals": [
+   "bird"
+  ],
+  "objects": []
+ }
+]

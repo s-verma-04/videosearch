@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.part
+.streamlit/secrets.toml
+
+# model weights download automatically on first use (CLIP is 289 MB, too big for GitHub)
+models/*.ts
+models/yolo*.pt
+
+# your own videos and their analysis stay local, but the four demo videos are committed so the
+# deployed app has something to search straight away
+data/videos/*
+!data/videos/wildlife-and-places.mp4
+!data/videos/shapes-demo1.mp4
+!data/videos/shapes-demo2.mp4
+!data/videos/shapes-demo3.mp4
+data/library/*
+!data/library/wildlife-and-places/
+!data/library/shapes-demo1/
+!data/library/shapes-demo2/
+!data/library/shapes-demo3/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+models/*.ts
+models/yolo*.pt

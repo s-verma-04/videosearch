@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Video Search{% endblock %} · Footage Finder</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='5' width='20' height='14' rx='2' fill='%2318212f'/%3E%3Ccircle cx='12' cy='12' r='4' fill='%23ffd166'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="{{ url_for('home') }}">
+    <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2" fill="#2a3546"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="#ffd166" stroke-width="2"/><path d="M15.3 15.3 19 19" stroke="#ffd166" stroke-width="2" stroke-linecap="round"/></svg>
+    Footage Finder
+  </a>
+  {% set ep = request.endpoint %}
+  <nav aria-label="Main">
+    <a href="{{ url_for('home') }}" {% if ep in ('home','search_image') %}aria-current="page"{% endif %}>Search</a>
+    <a href="{{ url_for('library_page') }}" {% if ep in ('library_page','video_page','upload') %}aria-current="page"{% endif %}>Library</a>
+    <a href="{{ url_for('tags_page') }}" {% if ep == 'tags_page' %}aria-current="page"{% endif %}>What's inside</a>
+  </nav>
+  <span class="status">{{ n_videos }} video{{ '' if n_videos == 1 else 's' }}{% if not models_ready %} · AI models download on first use{% endif %}</span>
+</header>
+<main>{% block main %}{% endblock %}</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

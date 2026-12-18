@@ -1,0 +1,8 @@
+{# chips for a list of tags; link=True makes each one a tag search #}
+<div class="chips">
+{% for t in tags if t.kind != 'color' or show_colors %}
+  {% set label = t.species if t.species else t.name %}
+  <a class="chip k-{{ t.kind }}" href="{{ url_for('home', tag=t.name) }}" title="{{ kind_labels[t.kind] }} · {{ '%d'|format(t.conf*100) }}% confidence{% if t.species %} · {{ t.name }}{% endif %}">
+    {% if t.count and t.count > 1 %}<b>{{ t.count }}×</b>{% endif %}{{ label }}</a>
+{% endfor %}
+</div>

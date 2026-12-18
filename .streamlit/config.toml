@@ -1,0 +1,18 @@
+[server]
+# Largest video a visitor can upload (MB). Streamlit Community Cloud apps have about 2.7 GB of
+# memory, and uploads are held in memory, so keep this modest.
+maxUploadSize = 200
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0e7c66"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef1f4"
+textColor = "#18212f"

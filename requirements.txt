@@ -1,0 +1,19 @@
+# CPU-only PyTorch: the default PyPI build bundles CUDA (several GB) and would not fit on
+# Streamlit Community Cloud. The extra index serves the small CPU wheels (and the normal
+# wheels on macOS), so the same file works locally on every OS.
+--extra-index-url https://download.pytorch.org/whl/cpu
+# No exact pins: the installer picks a torch/torchvision pair that has wheels for the
+# Python version the server uses (Streamlit Cloud may use Python 3.14).
+torch>=2.9
+torchvision>=0.24
+
+streamlit>=1.50
+ultralytics>=8.3
+numpy
+opencv-python
+scikit-learn
+imageio-ffmpeg
+pillow
+regex
+ftfy
+flask>=3.0

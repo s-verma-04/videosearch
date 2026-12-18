@@ -1,0 +1,482 @@
+{
+ "id": "shapes-demo3",
+ "name": "shapes_demo3.mp4",
+ "file": "shapes-demo3.mp4",
+ "digest": "3064eb3e0fa24da1",
+ "added": "2026-12-18T12:33:18",
+ "index_seconds": 4.8,
+ "has_subtitles": true,
+ "duration": 16.0,
+ "fps": 12.0,
+ "width": 256,
+ "height": 256,
+ "frames": 192,
+ "shots": [
+  [
+   0.0,
+   4.0
+  ],
+  [
+   4.0,
+   6.0
+  ],
+  [
+   6.0,
+   8.0
+  ],
+  [
+   8.0,
+   10.0
+  ],
+  [
+   10.0,
+   12.0
+  ],
+  [
+   12.0,
+   14.0
+  ],
+  [
+   14.0,
+   16.0
+  ]
+ ],
+ "scenes": [
+  {
+   "scene": 0,
+   "start": 0.0,
+   "end": 8.0,
+   "label": "sunset, outer space"
+  },
+  {
+   "scene": 1,
+   "start": 8.0,
+   "end": 10.0,
+   "label": "screen or text"
+  },
+  {
+   "scene": 2,
+   "start": 10.0,
+   "end": 12.0,
+   "label": "screen or text"
+  },
+  {
+   "scene": 3,
+   "start": 12.0,
+   "end": 14.0,
+   "label": "sunset"
+  },
+  {
+   "scene": 4,
+   "start": 14.0,
+   "end": 16.0,
+   "label": "cave, screen or text"
+  }
+ ],
+ "segments": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.0,
+   "shot": 0,
+   "thumb": "0000.jpg",
+   "tags": [
+    {
+     "name": "screen or text",
+     "kind": "scene",
+     "conf": 0.419
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.955
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.89
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, screen or text",
+   "scene": 0
+  },
+  {
+   "i": 1,
+   "start": 4.0,
+   "end": 6.0,
+   "shot": 1,
+   "thumb": "0001.jpg",
+   "tags": [
+    {
+     "name": "sunset",
+     "kind": "scene",
+     "conf": 0.588
+    },
+    {
+     "name": "outer space",
+     "kind": "scene",
+     "conf": 0.386
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.972
+    },
+    {
+     "name": "stop sign",
+     "kind": "object",
+     "conf": 0.609,
+     "count": 1
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.891
+    }
+   ],
+   "boxes": [
+    {
+     "label": "stop sign",
+     "conf": 0.61,
+     "box": [
+      0.4675,
+      0.311,
+      0.8585,
+      0.6995
+     ]
+    }
+   ],
+   "caption": "Outdoors, sunset: a stop sign",
+   "scene": 0
+  },
+  {
+   "i": 2,
+   "start": 6.0,
+   "end": 8.0,
+   "shot": 2,
+   "thumb": "0002.jpg",
+   "tags": [
+    {
+     "name": "sunset",
+     "kind": "scene",
+     "conf": 0.52
+    },
+    {
+     "name": "outer space",
+     "kind": "scene",
+     "conf": 0.413
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.962
+    },
+    {
+     "name": "night",
+     "kind": "setting",
+     "conf": 0.705
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.958
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, sunset",
+   "scene": 0
+  },
+  {
+   "i": 3,
+   "start": 8.0,
+   "end": 10.0,
+   "shot": 3,
+   "thumb": "0003.jpg",
+   "tags": [
+    {
+     "name": "screen or text",
+     "kind": "scene",
+     "conf": 0.85
+    },
+    {
+     "name": "tv",
+     "kind": "object",
+     "conf": 0.804,
+     "count": 1
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.941
+    }
+   ],
+   "boxes": [
+    {
+     "label": "tv",
+     "conf": 0.8,
+     "box": [
+      0.5034,
+      0.5175,
+      0.7623,
+      0.7892
+     ]
+    }
+   ],
+   "caption": "Screen or text: a tv",
+   "scene": 1
+  },
+  {
+   "i": 4,
+   "start": 10.0,
+   "end": 12.0,
+   "shot": 4,
+   "thumb": "0004.jpg",
+   "tags": [
+    {
+     "name": "screen or text",
+     "kind": "scene",
+     "conf": 0.646
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.904
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.921
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, screen or text",
+   "scene": 2
+  },
+  {
+   "i": 5,
+   "start": 12.0,
+   "end": 14.0,
+   "shot": 5,
+   "thumb": "0005.jpg",
+   "tags": [
+    {
+     "name": "sunset",
+     "kind": "scene",
+     "conf": 0.986
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.991
+    },
+    {
+     "name": "daytime",
+     "kind": "setting",
+     "conf": 0.804
+    },
+    {
+     "name": "cake",
+     "kind": "object",
+     "conf": 0.596,
+     "count": 1
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.938
+    }
+   ],
+   "boxes": [
+    {
+     "label": "cake",
+     "conf": 0.6,
+     "box": [
+      0.3701,
+      0.2069,
+      0.6482,
+      0.4952
+     ]
+    }
+   ],
+   "caption": "Outdoors, sunset: a cake",
+   "scene": 3
+  },
+  {
+   "i": 6,
+   "start": 14.0,
+   "end": 16.0,
+   "shot": 6,
+   "thumb": "0006.jpg",
+   "tags": [
+    {
+     "name": "cave",
+     "kind": "scene",
+     "conf": 0.416
+    },
+    {
+     "name": "screen or text",
+     "kind": "scene",
+     "conf": 0.377
+    },
+    {
+     "name": "outdoors",
+     "kind": "setting",
+     "conf": 0.867
+    },
+    {
+     "name": "black",
+     "kind": "color",
+     "conf": 0.91
+    }
+   ],
+   "boxes": [],
+   "caption": "Outdoors, cave",
+   "scene": 4
+  }
+ ],
+ "summary": {
+  "scene": {
+   "screen or text": {
+    "segments": 4,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      0.0,
+      4.0
+     ],
+     [
+      8.0,
+      12.0
+     ],
+     [
+      14.0,
+      16.0
+     ]
+    ],
+    "conf": 0.85
+   },
+   "sunset": {
+    "segments": 3,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      4.0,
+      8.0
+     ],
+     [
+      12.0,
+      14.0
+     ]
+    ],
+    "conf": 0.986
+   },
+   "outer space": {
+    "segments": 2,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      4.0,
+      8.0
+     ]
+    ],
+    "conf": 0.413
+   },
+   "cave": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      14.0,
+      16.0
+     ]
+    ],
+    "conf": 0.416
+   }
+  },
+  "setting": {
+   "outdoors": {
+    "segments": 6,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      0.0,
+      8.0
+     ],
+     [
+      10.0,
+      16.0
+     ]
+    ],
+    "conf": 0.991
+   },
+   "night": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      6.0,
+      8.0
+     ]
+    ],
+    "conf": 0.705
+   },
+   "daytime": {
+    "segments": 1,
+    "max_count": 0,
+    "species": [],
+    "times": [
+     [
+      12.0,
+      14.0
+     ]
+    ],
+    "conf": 0.804
+   }
+  },
+  "object": {
+   "stop sign": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      4.0,
+      6.0
+     ]
+    ],
+    "conf": 0.609
+   },
+   "tv": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      8.0,
+      10.0
+     ]
+    ],
+    "conf": 0.804
+   },
+   "cake": {
+    "segments": 1,
+    "max_count": 1,
+    "species": [],
+    "times": [
+     [
+      12.0,
+      14.0
+     ]
+    ],
+    "conf": 0.596
+   }
+  }
+ }
+}

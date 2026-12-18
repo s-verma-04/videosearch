@@ -1,0 +1,8 @@
+<div class="player">
+  <video id="player" controls playsinline preload="metadata" {% if src %}src="{{ src }}"{% endif %}></video>
+  <svg class="boxes" aria-hidden="true"></svg>
+</div>
+<div class="nowplaying">
+  <span id="now" class="muted">{{ hint }}</span>
+  <label class="toggle"><input type="checkbox" id="showboxes" checked> Show detections</label>
+</div>
